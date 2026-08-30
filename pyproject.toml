@@ -17,5 +17,10 @@ dev = [
     "numpy"
 ]
 
-[tool.comfy-nodes]
-publisher = "@comfygotchi"
+[project.urls]
+Repository = "https://github.com/DenRakEiw/ComfyGotchi"
+"Bug Tracker" = "https://github.com/DenRakEiw/ComfyGotchi/issues"
+
+[tool.comfy]
+PublisherId = "denrakeiw"
+DisplayName = "ComfyGotchi"
