@@ -1,5 +1,7 @@
 # ComfyGotchi
 
+> 📦 **Also part of [DenRakEiw_Nodes](https://github.com/DenRakEiw/DenRakEiw_Nodes)**, my complete node pack. There the node is called `ComfyGotchi *DRE`, so both can be installed side by side.
+
 A Tamagotchi that lives inside ComfyUI and feeds on your AI slop.
 
 ![ComfyGotchi in ComfyUI](images/example.png)
@@ -94,3 +96,7 @@ To reset your Tamagotchi back to an egg:
 ```bash
 curl -X POST http://127.0.0.1:8188/comfygotchi/reset
 ```
+
+## License
+
+MIT, see [LICENSE](LICENSE).
